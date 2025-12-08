@@ -11,5 +11,6 @@ function handleSubmit(event){
         data.email = form.elements.email.value.trim();
         data.password = form.elements.password.value.trim();
         console.log(data);
+        form.reset();
     }
 }
